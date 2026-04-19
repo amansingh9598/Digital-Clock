@@ -32,8 +32,9 @@ Uses JavaScript Date object to fetch current time
 Updates time every second using setInterval()
 Dynamically updates UI with latest time values
 
-## 👉 Digital clocks typically display hours, minutes, and seconds numerically instead of analog hands
-📌 Future Improvements
+ 👉 Digital clocks typically display hours, minutes, and seconds numerically instead of analog hands
+
+## 📌 Future Improvements
 🌙 Dark / Light mode toggle
 🌍 Multiple timezone support
 📅 Add date display
